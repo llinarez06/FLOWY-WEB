@@ -11,7 +11,7 @@
   const COMPANY_DATASETS = {
     andes: {
       currency: 'VES',
-      location: 'Sucursal Centro · ALM-01',
+      location: 'Sucursal Centro · Almacén Principal',
       meta: 'Aislamiento total · VES',
       cxp: 'Bs 139,20',
       cxc: 'Bs 556,80',
@@ -28,7 +28,7 @@
     },
     norte: {
       currency: 'USD',
-      location: 'Tienda Este · ALM-NORTE',
+      location: 'Tienda Este · Almacén Norte',
       meta: 'Aislamiento total · USD',
       cxp: '$ 4.820,00',
       cxc: '$ 14.350,00',
@@ -45,7 +45,7 @@
     },
     caribe: {
       currency: 'USD',
-      location: 'Punto de Venta Puerto · ALM-02',
+      location: 'Tienda Puerto · Almacén Central',
       meta: 'Aislamiento total · USD',
       cxp: '$ 2.150,00',
       cxc: '$ 9.780,00',
@@ -92,8 +92,8 @@
       impact: 'Visibilidad real de caja'
     },
     6: {
-      label: 'Paso 6 · Archivo automático con SHA-256',
-      text: 'El PDF de la factura y la nota de entrega se archivan automáticamente en la categoría del expediente único, protegidos con huella SHA-256 y bitácora inmutable.',
+      label: 'Paso 6 · Archivo automático',
+      text: 'El PDF de la factura y la nota de entrega se archivan automáticamente en la categoría del expediente único, con respaldo íntegro e historial de auditoría.',
       impact: 'Listo para auditar 24/7'
     }
   };
@@ -153,9 +153,9 @@
     inventario: {
       kicker: 'Pestaña 5 · Inventario y Kardex Multi-Almacén',
       title: 'Existencias, condición fiscal y kardex por almacén',
-      desc: 'Administre productos gravables o exentos clasificados por almacén físico o lógico, con alertas de stock bajo, ajustes de entrada/salida y trazabilidad completa de movimientos.',
+      desc: 'Administre productos gravables o exentos clasificados por almacén, con alertas de stock bajo, ajustes de entrada/salida y trazabilidad completa de movimientos.',
       bullets: [
-        'Clasificación de productos por almacén (ALM-01, ALM-02) y categoría',
+        'Clasificación de productos por almacén, ubicación y categoría',
         'Condición fiscal por producto (gravable o exento) y alertas de bajo stock',
         'Kardex detallado de entradas, salidas, ajustes y costo de ventas'
       ],
@@ -224,7 +224,7 @@
       },
       {
         role: 'bot',
-        text: 'Sí. Al vincular el expediente del cliente o proveedor, el PDF se archiva automáticamente en su categoría configurada con huella SHA-256.'
+        text: 'Sí. Al vincular el expediente del cliente o proveedor, el PDF se archiva automáticamente en su categoría con respaldo verificable.'
       }
     ],
     ocr: [
@@ -237,7 +237,7 @@
         heading: 'Dentro del detalle del expediente:',
         steps: [
           'Seleccione la categoría documental y pulse Subir documento.',
-          'Adjunte la imagen o PDF del SENIAT y haga clic en Leer cédula / RIF con OCR.',
+          'Adjunte la imagen o PDF del SENIAT y haga clic en Leer cédula / RIF automáticamente.',
           'Verifique el número (V-/J-), razón social, fecha de vencimiento y nivel de confianza antes de guardar.'
         ]
       },
@@ -247,30 +247,30 @@
       },
       {
         role: 'bot',
-        text: 'No. El procesamiento se ejecuta localmente con Tesseract en su propia instancia; el archivo nunca sale de su servidor.'
+        text: 'No. La lectura se realiza de forma privada dentro de su propia plataforma; el archivo nunca sale de su empresa.'
       }
     ],
     workflow: [
       {
         role: 'user',
-        text: '¿Cómo funcionan las aprobaciones con SLA y colas de rol?'
+        text: '¿Cómo funcionan las aprobaciones con plazos y bandejas de equipo?'
       },
       {
         role: 'bot',
-        heading: 'En Workflows y Tareas y bandeja:',
+        heading: 'En Flujos de aprobación y Tareas y bandeja:',
         steps: [
-          'Diseñe el flujo multi-paso en Workflows definiendo responsables, SLA en horas y acciones (Aprobar, Rechazar o Devolver).',
-          'Inicie el workflow desde un documento o expediente.',
-          'Cualquier miembro del rol asignado pulsa Tomar en su bandeja para evitar trabajo duplicado y registra su decisión.'
+          'Diseñe el flujo paso a paso definiendo responsables, plazos por etapa y acciones (Aprobar, Rechazar o Devolver).',
+          'Inicie el flujo de aprobación desde un documento o expediente.',
+          'Cualquier miembro del equipo asignado pulsa Tomar en su bandeja para evitar trabajo duplicado y registra su decisión.'
         ]
       },
       {
         role: 'user',
-        text: '¿Qué ocurre si editamos el workflow mientras hay procesos activos?'
+        text: '¿Qué ocurre si editamos un flujo mientras hay aprobaciones en curso?'
       },
       {
         role: 'bot',
-        text: 'Los procesos en curso conservan una copia de su versión original y continúan sin interrupciones.'
+        text: 'Las aprobaciones en curso conservan las reglas con las que iniciaron y continúan sin interrupciones.'
       }
     ],
     estructura: [
@@ -282,9 +282,9 @@
         role: 'bot',
         heading: 'En Configuración → Empresas, Sucursales y Almacenes:',
         steps: [
-          'Al crear una empresa, Flowly inicializa automáticamente su plan de cuentas, mapeo contable, plantilla fiscal y cajas iniciales.',
+          'Al crear una empresa, Flowly prepara automáticamente su plan de cuentas, mapeo contable, plantilla fiscal y cajas iniciales.',
           'En Sucursales / Tiendas registre sedes (Sucursal, Tienda o Punto de venta) y asígnelas al perfil de sus usuarios.',
-          'En Almacenes cree ubicaciones (ej. ALM-01) para clasificar y filtrar el inventario por compañía.'
+          'En Almacenes cree ubicaciones (por ejemplo, Almacén Principal) para clasificar y filtrar el inventario por compañía.'
         ]
       },
       {
@@ -303,10 +303,10 @@
       },
       {
         role: 'bot',
-        heading: 'En Reportes y dashboards → Constructor de reportes:',
+        heading: 'En Reportes e indicadores → Constructor de reportes:',
         steps: [
           'Elija la fuente documental (Expedientes, Documentos, Tareas) o financiera (Órdenes, CxP/CxC, Pagos, Inventario, Bancos o Notas de entrega).',
-          'Seleccione columnas, filtros tipados y agrupaciones (conteo, suma, promedio, mínimo o máximo).',
+          'Seleccione columnas, filtros y agrupaciones (conteo, suma, promedio, mínimo o máximo).',
           'Guarde la definición para reutilizarla y exporte en CSV, Excel (.xlsx) o PDF.'
         ]
       },
@@ -316,7 +316,7 @@
       },
       {
         role: 'bot',
-        text: 'Sí. Toda exportación se registra en Auditoría con usuario, fecha, hora e IP.'
+        text: 'Sí. Toda exportación se registra en Auditoría con usuario, fecha y hora.'
       }
     ],
     auditoria: [
@@ -328,18 +328,18 @@
         role: 'bot',
         heading: 'En Análisis y control → Auditoría:',
         steps: [
-          'Filtre por actor, acción, expediente, documento o rango de fechas.',
-          'Pulse el botón de verificación criptográfica para recorrer la cadena de hashes SHA-256 de su organización.',
+          'Filtre por usuario, acción, expediente, documento o rango de fechas.',
+          'Pulse el botón de verificación de integridad para comprobar que el historial completo permanezca intacto.',
           'Exporte la evidencia filtrada en CSV para auditores internos o externos.'
         ]
       },
       {
         role: 'user',
-        text: '¿Es posible editar o borrar un evento desde la base de datos?'
+        text: '¿Es posible editar o borrar un evento del historial?'
       },
       {
         role: 'bot',
-        text: 'No. Un trigger de PostgreSQL bloquea UPDATE, DELETE y TRUNCATE sobre la bitácora, garantizando inmutabilidad real.'
+        text: 'No. El historial está protegido para impedir cualquier modificación o borrado, garantizando trazabilidad total.'
       }
     ]
   };
@@ -871,10 +871,10 @@
     if (modalGoOnPremise) {
       modalGoOnPremise.addEventListener('click', function () {
         if (deploymentSelect) {
-          deploymentSelect.value = 'On-Premise (Docker / MinIO)';
+          deploymentSelect.value = 'En servidores propios';
         }
         if (interestInput) {
-          interestInput.value = 'Evaluación de despliegue On-Premise (Docker / MinIO / Offline)';
+          interestInput.value = 'Evaluación de instalación en servidores propios';
         }
         closeModal();
       });

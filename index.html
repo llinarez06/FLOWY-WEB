@@ -6,12 +6,12 @@
   <title>Flowly — Plataforma Integral de Gestión Documental, Tesorería, Inventario y Contabilidad Multiempresa</title>
   <meta
     name="description"
-    content="18 módulos nativos en un solo flujo: expedientes dinámicos, OCR local de cédula y RIF, workflows BPM con SLA, tesorería multiempresa, sucursales, almacenes, facturación fiscal, contabilidad automática, auditoría SHA-256 y asistente con IA."
+    content="18 módulos integrados en un solo flujo: expedientes personalizables, lectura automática de cédula y RIF, flujos de aprobación, tesorería multiempresa, sucursales, almacenes, facturación fiscal, contabilidad automática, auditoría inalterable y asistente con IA."
   />
   <meta property="og:title" content="Flowly — Su operación documental, logística y financiera, en un solo flujo" />
   <meta
     property="og:description"
-    content="Centralice documentos, aprobaciones BPM, compras, ventas, inventario multi-almacén, facturación fiscal y contabilidad multiempresa con seguridad corporativa RLS y despliegue en nube u on-premise."
+    content="Centralice documentos, flujos de aprobación, compras, ventas, inventario por almacén, facturación fiscal y contabilidad multiempresa con privacidad total de información y despliegue en la nube o servidores propios."
   />
   <meta property="og:type" content="website" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -117,7 +117,7 @@
         <div class="hero__content">
           <div class="hero__badge">
             <span class="hero__badge-dot" aria-hidden="true"></span>
-            18 módulos integrados · Documentos, BPM, Tesorería, Almacenes y Contabilidad
+            18 módulos integrados · Documentos, Aprobaciones, Tesorería, Almacenes y Contabilidad
           </div>
 
           <h1 class="hero__title">
@@ -125,9 +125,9 @@
           </h1>
 
           <p class="hero__subtitle">
-            Expedientes dinámicos, OCR local de cédula y RIF, workflows BPM con SLA, pagos y tesorería
-            multiempresa, sucursales, inventario multi-almacén, facturación fiscal, contabilidad automática,
-            auditoría inmutable SHA-256 y asistente con IA en una plataforma lista desde el primer día.
+            Expedientes inteligentes, lectura automática de cédula y RIF, flujos de aprobación, pagos y tesorería
+            multiempresa, sucursales, inventario por almacén, facturación fiscal, contabilidad automática,
+            auditoría inalterable y asistente con IA en una plataforma lista desde el primer día.
           </p>
 
           <div class="hero__cta-row">
@@ -156,11 +156,11 @@
             </span>
             <span class="hero__trust-item">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12" /></svg>
-              PostgreSQL RLS + Cadena SHA-256
+              Seguridad corporativa y auditoría total
             </span>
             <span class="hero__trust-item">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12" /></svg>
-              Nube u On-Premise (Docker offline)
+              En la nube o en sus propios servidores
             </span>
           </div>
         </div>
@@ -176,7 +176,7 @@
                   <strong>Pagos y tesorería</strong>
                 </div>
                 <span class="location-badge" id="activeLocationBadge">
-                  Sucursal Centro · ALM-01
+                  Sucursal Centro · Almacén Principal
                 </span>
               </div>
 
@@ -244,16 +244,16 @@
                       <div class="notif-item">
                         <div>
                           <strong>Bajo stock en almacén</strong>
-                          <span>3 productos bajo mínimo en ALM-01</span>
+                          <span>3 productos bajo mínimo en Almacén Principal</span>
                         </div>
                         <span class="notif-sev notif-sev--warning">Stock</span>
                       </div>
                       <div class="notif-item">
                         <div>
-                          <strong>Tarea pendiente en cola de rol</strong>
-                          <span>Aprobar OC-0001 antes del SLA (4 h)</span>
+                          <strong>Tarea pendiente en bandeja</strong>
+                          <span>Aprobar OC-0001 hoy (vence en 4 h)</span>
                         </div>
-                        <span class="notif-sev notif-sev--warning">SLA</span>
+                        <span class="notif-sev notif-sev--warning">Plazo</span>
                       </div>
                       <div class="notif-item">
                         <div>
@@ -364,12 +364,12 @@
 
           <!-- Quick Capability Anchors -->
           <div class="hero-pills">
-            <a href="#modulos" class="feature-pill">Taxonomía dinámica y OCR local</a>
-            <a href="#modulos" class="feature-pill">Workflows BPM con SLA</a>
-            <a href="#pagos-tesoreria" class="feature-pill">8 pestañas de Tesorería</a>
-            <a href="#pagos-tesoreria" class="feature-pill">Sucursales y Almacenes</a>
-            <a href="#modulos" class="feature-pill">Reportes CSV, Excel y PDF</a>
-            <a href="#seguridad" class="feature-pill">Auditoría SHA-256 + IA</a>
+            <a href="#modulos" class="feature-pill">Expedientes a medida y lectura de RIF</a>
+            <a href="#modulos" class="feature-pill">Flujos de aprobación</a>
+            <a href="#pagos-tesoreria" class="feature-pill">Tesorería multiempresa</a>
+            <a href="#pagos-tesoreria" class="feature-pill">Sucursales y almacenes</a>
+            <a href="#modulos" class="feature-pill">Reportes en Excel y PDF</a>
+            <a href="#seguridad" class="feature-pill">Auditoría y Asistente con IA</a>
           </div>
         </div>
       </div>
@@ -410,7 +410,7 @@
             <ul class="check-list">
               <li><span class="check-list__icon check-list__icon--no" aria-hidden="true">&times;</span><span>Documentos vencidos, contratos sin renovar y expedientes incompletos que nadie detecta a tiempo.</span></li>
               <li><span class="check-list__icon check-list__icon--no" aria-hidden="true">&times;</span><span>Datos de cédulas y certificados RIF transcritos a mano, generando errores y reprocesos.</span></li>
-              <li><span class="check-list__icon check-list__icon--no" aria-hidden="true">&times;</span><span>Aprobaciones por correo o mensajería, sin responsables claros, sin SLA ni historial.</span></li>
+              <li><span class="check-list__icon check-list__icon--no" aria-hidden="true">&times;</span><span>Aprobaciones por correo o mensajería, sin responsables claros, sin plazos ni historial.</span></li>
               <li><span class="check-list__icon check-list__icon--no" aria-hidden="true">&times;</span><span>Facturas de proveedores perdidas o desvinculadas del expediente, del almacén y del presupuesto.</span></li>
               <li><span class="check-list__icon check-list__icon--no" aria-hidden="true">&times;</span><span>Inventario, notas de entrega, bancos y libro diario conciliados manualmente cada cierre.</span></li>
               <li><span class="check-list__icon check-list__icon--no" aria-hidden="true">&times;</span><span>Múltiples razones sociales, tiendas y almacenes mezclados en hojas de cálculo sin seguridad.</span></li>
@@ -430,11 +430,11 @@
 
             <ul class="check-list">
               <li><span class="check-list__icon check-list__icon--yes" aria-hidden="true">&#10003;</span><span>Alertas automáticas por ventana de días y campana de notificaciones en 8 categorías operativas.</span></li>
-              <li><span class="check-list__icon check-list__icon--yes" aria-hidden="true">&#10003;</span><span>OCR local (Tesseract + lectura nativa PDF SENIAT) que extrae cédulas y RIF sin salir de su servidor.</span></li>
-              <li><span class="check-list__icon check-list__icon--yes" aria-hidden="true">&#10003;</span><span>Workflows BPM visuales con colas de rol, SLA en horas y decisiones con trazabilidad completa.</span></li>
+              <li><span class="check-list__icon check-list__icon--yes" aria-hidden="true">&#10003;</span><span>Lectura automática de cédulas y RIF sin transcribir a mano y sin que sus documentos salgan de su empresa.</span></li>
+              <li><span class="check-list__icon check-list__icon--yes" aria-hidden="true">&#10003;</span><span>Flujos visuales de aprobación con bandeja de tareas, plazos definidos y trazabilidad completa.</span></li>
               <li><span class="check-list__icon check-list__icon--yes" aria-hidden="true">&#10003;</span><span>Cada factura y nota de entrega se archiva automáticamente en el expediente del proveedor o cliente.</span></li>
               <li><span class="check-list__icon check-list__icon--yes" aria-hidden="true">&#10003;</span><span>Compras y ventas que actualizan inventario por almacén, presupuestos, bancos y libro diario.</span></li>
-              <li><span class="check-list__icon check-list__icon--yes" aria-hidden="true">&#10003;</span><span>Multiempresa, multi-sucursal y multi-almacén con aislamiento PostgreSQL RLS y auditoría SHA-256.</span></li>
+              <li><span class="check-list__icon check-list__icon--yes" aria-hidden="true">&#10003;</span><span>Multiempresa, multi-sucursal y multi-almacén con información aislada y auditoría inalterable.</span></li>
             </ul>
           </article>
         </div>
@@ -446,7 +446,7 @@
               <span class="metric-card__number">18</span>
               <span class="metric-card__unit">módulos</span>
             </div>
-            <p class="metric-card__desc">Nativos y conectados en una sola arquitectura modular sin sistemas aislados.</p>
+            <p class="metric-card__desc">Integrados en una sola plataforma, sin sistemas aislados ni doble carga.</p>
           </div>
           <div class="metric-card">
             <div class="metric-card__value">
@@ -474,14 +474,14 @@
               <span class="metric-card__number">7</span>
               <span class="metric-card__unit">tipos de campo</span>
             </div>
-            <p class="metric-card__desc">Sin código para expedientes y categorías, incluyendo tablas configurables y diccionarios.</p>
+            <p class="metric-card__desc">Personalizables sin programar, incluyendo tablas y listas desplegables.</p>
           </div>
           <div class="metric-card">
             <div class="metric-card__value">
               <span class="metric-card__number">100%</span>
               <span class="metric-card__unit">auditable</span>
             </div>
-            <p class="metric-card__desc">Bitácora inmutable protegida en PostgreSQL con cadena de hashes SHA-256 verificable.</p>
+            <p class="metric-card__desc">De las operaciones registradas en un historial que no se puede alterar.</p>
           </div>
         </div>
 
@@ -515,8 +515,8 @@
             Módulos que trabajan <span class="text-accent">juntos</span>, no por separado.
           </h2>
           <p class="section-subtitle">
-            Active los módulos que necesita hoy y escale sin migraciones. Todos comparten la misma base de datos,
-            roles RBAC, notificaciones en tiempo real y cadena de auditoría inmutable.
+            Active los módulos que necesita hoy y escale sin migraciones. Todos comparten la misma información,
+            roles y permisos, notificaciones en tiempo real y un registro de auditoría inalterable.
           </p>
         </div>
 
@@ -535,7 +535,7 @@
             Analítica y Auditoría (2)
           </button>
           <button type="button" class="filter-tab" role="tab" aria-selected="false" data-module-filter="gobierno">
-            Gobierno y Multi-Tenant (2)
+            Gobierno y Accesos (2)
           </button>
         </div>
 
@@ -548,14 +548,14 @@
               </span>
               <span class="module-cat-tag">Operación</span>
             </div>
-            <h3 class="module-card__title">Panel de control ejecutivo</h3>
+            <h3 class="module-card__title">Panel de control</h3>
             <p class="module-card__desc">Vista en tiempo real de documentos, validaciones, tareas y vencimientos.</p>
             <ul class="module-card__list">
               <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>Períodos comparativos de 7, 30 y 90 días</li>
               <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>Gráfico interactivo Cargados vs. Validados</li>
               <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>Filtro directo de documentos por vencer con visor</li>
             </ul>
-            <button type="button" class="module-card__cta" data-select-interest="Panel de control ejecutivo">Ver en demo &rarr;</button>
+            <button type="button" class="module-card__cta" data-select-interest="Panel de control">Ver en demo &rarr;</button>
           </article>
 
           <!-- 2. Casos y expedientes -->
@@ -566,17 +566,17 @@
               </span>
               <span class="module-cat-tag">Operación</span>
             </div>
-            <h3 class="module-card__title">Casos y expedientes únicos</h3>
-            <p class="module-card__desc">Carpeta digital estructurada por cliente, proveedor, empleado o proyecto.</p>
+            <h3 class="module-card__title">Casos y expedientes</h3>
+            <p class="module-card__desc">Carpeta digital estructurada por cliente, proveedor, colaborador o proyecto.</p>
             <ul class="module-card__list">
-              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>Metadata dinámica editable y búsqueda instantánea</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>Campos personalizables y búsqueda instantánea</li>
               <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>Control de versiones y fechas de vigencia por archivo</li>
               <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>Archivo automático de facturas de proveedor/cliente</li>
             </ul>
-            <button type="button" class="module-card__cta" data-select-interest="Casos y expedientes únicos">Ver en demo &rarr;</button>
+            <button type="button" class="module-card__cta" data-select-interest="Casos y expedientes">Ver en demo &rarr;</button>
           </article>
 
-          <!-- 3. Taxonomía dinámica -->
+          <!-- 3. Expedientes personalizables -->
           <article class="module-card" data-category="operacion">
             <div class="module-card__meta">
               <span class="icon-tile icon-tile--blue" aria-hidden="true">
@@ -584,17 +584,17 @@
               </span>
               <span class="module-cat-tag">Operación</span>
             </div>
-            <h3 class="module-card__title">Taxonomía dinámica (Definiciones de caso)</h3>
+            <h3 class="module-card__title">Expedientes personalizables</h3>
             <p class="module-card__desc">Adapte Flowly a su industria sin programación ni desarrollos a medida.</p>
             <ul class="module-card__list">
-              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>7 tipos de campos: texto, número, fecha, fecha/hora, diccionario, tabla y checkbox</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>7 tipos de campos: texto, número, fecha, fecha/hora, lista desplegable, tabla y casilla</li>
               <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>Categorías documentales obligatorias y campos por documento</li>
               <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>Opción «Guardar factura de proveedor» conectada a Tesorería</li>
             </ul>
-            <button type="button" class="module-card__cta" data-select-interest="Taxonomía dinámica (Definiciones de caso)">Ver en demo &rarr;</button>
+            <button type="button" class="module-card__cta" data-select-interest="Expedientes personalizables">Ver en demo &rarr;</button>
           </article>
 
-          <!-- 4. Diccionarios documentales -->
+          <!-- 4. Listas y catálogos -->
           <article class="module-card" data-category="operacion">
             <div class="module-card__meta">
               <span class="icon-tile icon-tile--blue" aria-hidden="true">
@@ -602,17 +602,17 @@
               </span>
               <span class="module-cat-tag">Operación</span>
             </div>
-            <h3 class="module-card__title">Diccionarios documentales</h3>
+            <h3 class="module-card__title">Listas y catálogos</h3>
             <p class="module-card__desc">Catálogos desplegables reutilizables para estandarizar datos en toda la empresa.</p>
             <ul class="module-card__list">
               <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>Listas maestras de departamentos, bancos, países y tipos</li>
               <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>Ordenamiento, activación y desactivación sin romper históricos</li>
               <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>Garantiza reportes limpios sin errores de escritura</li>
             </ul>
-            <button type="button" class="module-card__cta" data-select-interest="Diccionarios documentales">Ver en demo &rarr;</button>
+            <button type="button" class="module-card__cta" data-select-interest="Listas y catálogos">Ver en demo &rarr;</button>
           </article>
 
-          <!-- 5. Repositorio global de Documentos -->
+          <!-- 5. Buscador de documentos -->
           <article class="module-card" data-category="operacion">
             <div class="module-card__meta">
               <span class="icon-tile icon-tile--teal" aria-hidden="true">
@@ -620,35 +620,35 @@
               </span>
               <span class="module-cat-tag">Operación</span>
             </div>
-            <h3 class="module-card__title">Repositorio global de Documentos</h3>
+            <h3 class="module-card__title">Buscador de documentos</h3>
             <p class="module-card__desc">Localice, previsualice y audite cualquier archivo cargado en segundos.</p>
             <ul class="module-card__list">
-              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>Búsqueda de alta velocidad sobre JSONB con índices GIN</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>Búsqueda instantánea por nombre, código, categoría o datos del expediente</li>
               <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>Visor emergente de PDF e imágenes sin descargar al equipo</li>
               <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>Estados de revisión (Pendiente, En revisión, Aprobado, Rechazado)</li>
             </ul>
-            <button type="button" class="module-card__cta" data-select-interest="Repositorio global de Documentos">Ver en demo &rarr;</button>
+            <button type="button" class="module-card__cta" data-select-interest="Buscador de documentos">Ver en demo &rarr;</button>
           </article>
 
-          <!-- 6. OCR local de Cédula y RIF -->
+          <!-- 6. Lectura automática de cédula y RIF -->
           <article class="module-card module-card--featured" data-category="operacion">
             <div class="module-card__meta">
               <span class="icon-tile icon-tile--brand" aria-hidden="true">
                 <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2L12 3z" /></svg>
               </span>
-              <span class="module-cat-tag">Operación · IA/OCR</span>
+              <span class="module-cat-tag">Operación</span>
             </div>
-            <h3 class="module-card__title">OCR local de Cédula y RIF</h3>
-            <p class="module-card__desc">Lectura automática de identidad y documentos fiscales con privacidad total.</p>
+            <h3 class="module-card__title">Lectura automática de cédula y RIF</h3>
+            <p class="module-card__desc">Captura automática de identidad y documentos fiscales con privacidad total.</p>
             <ul class="module-card__list">
-              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>Motor Tesseract local + lectura nativa de PDFs del SENIAT</li>
-              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>Procesamiento local: el documento no sale de su servidor</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>Lectura automática de imágenes escaneadas y PDFs fiscales</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>Privacidad total: sus documentos nunca salen de su empresa</li>
               <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>Extrae número (V-/J-), razón social, vigencia y nivel de confianza</li>
             </ul>
-            <button type="button" class="module-card__cta" data-select-interest="OCR local de Cédula y RIF">Ver en demo &rarr;</button>
+            <button type="button" class="module-card__cta" data-select-interest="Lectura automática de cédula y RIF">Ver en demo &rarr;</button>
           </article>
 
-          <!-- 7. Tareas y bandeja -->
+          <!-- 7. Tareas y bandeja de trabajo -->
           <article class="module-card" data-category="operacion">
             <div class="module-card__meta">
               <span class="icon-tile icon-tile--green" aria-hidden="true">
@@ -656,35 +656,35 @@
               </span>
               <span class="module-cat-tag">Operación</span>
             </div>
-            <h3 class="module-card__title">Tareas y bandeja con colas de rol</h3>
-            <p class="module-card__desc">Gestione revisiones, aprobaciones y pendientes asignados a usuarios o roles.</p>
+            <h3 class="module-card__title">Tareas y bandeja de trabajo</h3>
+            <p class="module-card__desc">Gestione revisiones, aprobaciones y pendientes asignados a personas o equipos.</p>
             <ul class="module-card__list">
-              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>Colas grupales con acción «Tomar» para evitar trabajo duplicado</li>
-              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>Reasignación, prioridades y control de vencimientos SLA</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>Bandejas grupales con acción «Tomar» para evitar trabajo duplicado</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>Reasignación, prioridades y control de tiempos de entrega</li>
               <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>Comentarios obligatorios en rechazos e historial completo</li>
             </ul>
-            <button type="button" class="module-card__cta" data-select-interest="Tareas y bandeja con colas de rol">Ver en demo &rarr;</button>
+            <button type="button" class="module-card__cta" data-select-interest="Tareas y bandeja de trabajo">Ver en demo &rarr;</button>
           </article>
 
-          <!-- 8. Workflows BPM -->
+          <!-- 8. Flujos de aprobación -->
           <article class="module-card" data-category="operacion">
             <div class="module-card__meta">
               <span class="icon-tile icon-tile--green" aria-hidden="true">
                 <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="6" height="6" rx="1.5" /><rect x="15" y="15" width="6" height="6" rx="1.5" /><path d="M9 6h4a2 2 0 0 1 2 2v7" /></svg>
               </span>
-              <span class="module-cat-tag">Operación · BPM</span>
+              <span class="module-cat-tag">Operación</span>
             </div>
-            <h3 class="module-card__title">Workflows BPM visuales</h3>
-            <p class="module-card__desc">Diseñador de flujos de aprobación multi-paso con validación de rutas.</p>
+            <h3 class="module-card__title">Flujos de aprobación</h3>
+            <p class="module-card__desc">Diseñador visual de rutas de aprobación paso a paso para cada proceso.</p>
             <ul class="module-card__list">
-              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>SLA en horas por etapa y asignación por rol, usuario o iniciador</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>Plazos definidos por etapa y asignación por rol, persona o solicitante</li>
               <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>Acciones configurables: aprobar, rechazar o devolver a corrección</li>
-              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>Versionado seguro: editar un flujo no altera procesos en curso</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>Cambios seguros: editar un flujo no interrumpe trámites en curso</li>
             </ul>
-            <button type="button" class="module-card__cta" data-select-interest="Workflows BPM visuales">Ver en demo &rarr;</button>
+            <button type="button" class="module-card__cta" data-select-interest="Flujos de aprobación">Ver en demo &rarr;</button>
           </article>
 
-          <!-- 9. Alertas y Centro de notificaciones -->
+          <!-- 9. Alertas y notificaciones -->
           <article class="module-card" data-category="operacion">
             <div class="module-card__meta">
               <span class="icon-tile icon-tile--amber" aria-hidden="true">
@@ -692,14 +692,14 @@
               </span>
               <span class="module-cat-tag">Operación</span>
             </div>
-            <h3 class="module-card__title">Alertas y Centro de notificaciones</h3>
+            <h3 class="module-card__title">Alertas y notificaciones</h3>
             <p class="module-card__desc">Cumplimiento documental y operativo bajo control proactivo.</p>
             <ul class="module-card__list">
-              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>Semáforo de vencimientos: vencidos, &le;7, 8–15, 16–30, 60 y 90 días</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>Avisos anticipados de documentos vencidos, por vencer o faltantes</li>
               <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>Renovación de versión y asignación de revisión desde la alerta</li>
-              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>Campana en vivo con 8 categorías (tareas, stock, CxP, entregas)</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>Campana en vivo con 8 categorías (tareas, stock, pagos, entregas)</li>
             </ul>
-            <button type="button" class="module-card__cta" data-select-interest="Alertas y Centro de notificaciones">Ver en demo &rarr;</button>
+            <button type="button" class="module-card__cta" data-select-interest="Alertas y notificaciones">Ver en demo &rarr;</button>
           </article>
 
           <!-- 10. Recursos humanos -->
@@ -710,11 +710,11 @@
               </span>
               <span class="module-cat-tag">Operación · RRHH</span>
             </div>
-            <h3 class="module-card__title">Recursos humanos (Empleado)</h3>
+            <h3 class="module-card__title">Recursos humanos</h3>
             <p class="module-card__desc">Gestión especializada de expedientes laborales y vigencias del personal.</p>
             <ul class="module-card__list">
-              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>Ficha laboral con definición «Empleado» personalizable</li>
-              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>Contratos, constancias, reposos, exámenes y OCR de cédula/RIF</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>Ficha laboral personalizable por cargo o departamento</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>Contratos, constancias, reposos, exámenes y lectura automática de cédula/RIF</li>
               <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>Alertas tempranas de permisos y certificados por vencer</li>
             </ul>
             <button type="button" class="module-card__cta" data-select-interest="Recursos humanos">Ver en demo &rarr;</button>
@@ -728,17 +728,17 @@
               </span>
               <span class="module-cat-tag">Tesorería · 8 pestañas</span>
             </div>
-            <h3 class="module-card__title">Pagos y tesorería integral</h3>
+            <h3 class="module-card__title">Pagos y tesorería</h3>
             <p class="module-card__desc">Modo Compra y Modo Venta conectados a bancos, stock, fiscalidad y contabilidad.</p>
             <ul class="module-card__list">
               <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>8 pestañas: Órdenes, CxP/CxC, Presupuestos, Bancos, Inventario, Fiscal, Entregas y Contabilidad</li>
               <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>8 métodos de pago y cobro integrados con saldos bancarios</li>
               <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>6 procesos contables automáticos con libro diario en tiempo real</li>
             </ul>
-            <button type="button" class="module-card__cta" data-select-interest="Pagos y tesorería integral">Ver en demo &rarr;</button>
+            <button type="button" class="module-card__cta" data-select-interest="Pagos y tesorería">Ver en demo &rarr;</button>
           </article>
 
-          <!-- 12. Empresas -->
+          <!-- 12. Multiempresa -->
           <article class="module-card" data-category="finanzas">
             <div class="module-card__meta">
               <span class="icon-tile icon-tile--teal" aria-hidden="true">
@@ -746,14 +746,14 @@
               </span>
               <span class="module-cat-tag">Tesorería</span>
             </div>
-            <h3 class="module-card__title">Empresas (Multiempresa real)</h3>
-            <p class="module-card__desc">Opere todas sus razones sociales desde un solo entorno con total aislamiento.</p>
+            <h3 class="module-card__title">Multiempresa</h3>
+            <p class="module-card__desc">Opere todas sus razones sociales desde un solo entorno con información separada.</p>
             <ul class="module-card__list">
-              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>Auto-inicializa plan de cuentas, mapeo, plantilla fiscal y cajas al crear</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>Configura automáticamente plan de cuentas, mapeo, plantilla fiscal y cajas al crear</li>
               <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>Moneda base configurable por empresa (VES, USD)</li>
               <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>Desactivación segura sin perder históricos contables</li>
             </ul>
-            <button type="button" class="module-card__cta" data-select-interest="Empresas (Multiempresa real)">Ver en demo &rarr;</button>
+            <button type="button" class="module-card__cta" data-select-interest="Multiempresa">Ver en demo &rarr;</button>
           </article>
 
           <!-- 13. Sucursales y tiendas -->
@@ -768,7 +768,7 @@
             <p class="module-card__desc">Organice sus sedes comerciales por empresa y asigne usuarios por sede.</p>
             <ul class="module-card__list">
               <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>Clasificación por tipo: Sucursal, Tienda o Punto de venta</li>
-              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>Plantilla «Perfil Sucursal / Tienda» integrada con Roles RBAC</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>Perfiles de acceso por sucursal o tienda integrados con permisos</li>
               <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>Directorio con ubicación, responsable, teléfono y estado</li>
             </ul>
             <button type="button" class="module-card__cta" data-select-interest="Sucursales, tiendas y puntos de venta">Ver en demo &rarr;</button>
@@ -782,17 +782,17 @@
               </span>
               <span class="module-cat-tag">Logística</span>
             </div>
-            <h3 class="module-card__title">Almacenes multi-ubicación</h3>
-            <p class="module-card__desc">Clasifique todo su inventario en almacenes físicos o lógicos por empresa.</p>
+            <h3 class="module-card__title">Almacenes</h3>
+            <p class="module-card__desc">Clasifique todo su inventario por almacén y ubicación dentro de cada empresa.</p>
             <ul class="module-card__list">
-              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>Código de almacén (ALM-01), ubicación física y descripción</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>Identificación clara de cada almacén, ubicación y descripción</li>
               <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>Salto directo al inventario y kardex filtrado por almacén</li>
-              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>Logística totalmente aislada entre razones sociales</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>Logística totalmente separada entre razones sociales</li>
             </ul>
-            <button type="button" class="module-card__cta" data-select-interest="Almacenes multi-ubicación">Ver en demo &rarr;</button>
+            <button type="button" class="module-card__cta" data-select-interest="Almacenes">Ver en demo &rarr;</button>
           </article>
 
-          <!-- 15. Reportes y dashboards -->
+          <!-- 15. Reportes e indicadores -->
           <article class="module-card module-card--featured" data-category="analitica">
             <div class="module-card__meta">
               <span class="icon-tile icon-tile--brand" aria-hidden="true">
@@ -800,17 +800,17 @@
               </span>
               <span class="module-cat-tag">Analítica · 3 vistas</span>
             </div>
-            <h3 class="module-card__title">Reportes y dashboards avanzados</h3>
+            <h3 class="module-card__title">Reportes e indicadores</h3>
             <p class="module-card__desc">Inteligencia ejecutiva, operativa y constructor de reportes a medida.</p>
             <ul class="module-card__list">
-              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>Dashboard estratégico + Dashboard operativo de SLA y cuellos de botella</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>Vista ejecutiva para dirección y vista diaria de tiempos de respuesta</li>
               <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>Constructor cruzando expedientes, tareas, órdenes, CxP/CxC, inventario y bancos</li>
               <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>Reportes guardados y exportación a CSV, Excel (.xlsx) y PDF</li>
             </ul>
-            <button type="button" class="module-card__cta" data-select-interest="Reportes y dashboards avanzados">Ver en demo &rarr;</button>
+            <button type="button" class="module-card__cta" data-select-interest="Reportes e indicadores">Ver en demo &rarr;</button>
           </article>
 
-          <!-- 16. Auditoría criptográfica -->
+          <!-- 16. Auditoría e historial -->
           <article class="module-card" data-category="analitica">
             <div class="module-card__meta">
               <span class="icon-tile icon-tile--green" aria-hidden="true">
@@ -818,50 +818,50 @@
               </span>
               <span class="module-cat-tag">Auditoría</span>
             </div>
-            <h3 class="module-card__title">Auditoría criptográfica inmutable</h3>
-            <p class="module-card__desc">Evidencia irrefutable de cada acción para auditorías internas y externas.</p>
+            <h3 class="module-card__title">Auditoría e historial</h3>
+            <p class="module-card__desc">Historial completo e inalterable de cada acción para revisiones internas y externas.</p>
             <ul class="module-card__list">
-              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>Triggers de PostgreSQL que impiden modificar o borrar registros</li>
-              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>Cadena de hashes SHA-256 con botón de verificación en vivo</li>
-              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>Línea de tiempo por caso/documento, IP, user-agent y exportación CSV</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>Registro protegido: nadie puede modificar ni eliminar el historial</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>Verificación automática de integridad del historial en un clic</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>Línea de tiempo por expediente y documento con exportación CSV</li>
             </ul>
-            <button type="button" class="module-card__cta" data-select-interest="Auditoría criptográfica inmutable">Ver en demo &rarr;</button>
+            <button type="button" class="module-card__cta" data-select-interest="Auditoría e historial">Ver en demo &rarr;</button>
           </article>
 
-          <!-- 17. Usuarios y Roles RBAC -->
+          <!-- 17. Usuarios, roles y permisos -->
           <article class="module-card" data-category="gobierno">
             <div class="module-card__meta">
               <span class="icon-tile icon-tile--blue" aria-hidden="true">
                 <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" /><polyline points="9 12 11 14 15 10" /></svg>
               </span>
-              <span class="module-cat-tag">Gobierno · RBAC</span>
+              <span class="module-cat-tag">Gobierno</span>
             </div>
-            <h3 class="module-card__title">Usuarios y Roles RBAC granulares</h3>
+            <h3 class="module-card__title">Usuarios, roles y permisos</h3>
             <p class="module-card__desc">Controle exactamente qué módulos y acciones puede ejecutar cada persona.</p>
             <ul class="module-card__list">
-              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>Matriz granular: leer, crear, editar, eliminar, aprobar, exportar</li>
-              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>Cambios de rol en caliente sin reiniciar sesiones activas</li>
-              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>Desbloqueo de cuentas, clave temporal y revocación inmediata</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>Control por módulo y acción: consultar, crear, editar, aprobar y exportar</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>Actualización inmediata de permisos sin interrumpir al equipo</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>Desbloqueo de cuentas, claves temporales y cierre remoto de sesiones</li>
             </ul>
-            <button type="button" class="module-card__cta" data-select-interest="Usuarios y Roles RBAC granulares">Ver en demo &rarr;</button>
+            <button type="button" class="module-card__cta" data-select-interest="Usuarios, roles y permisos">Ver en demo &rarr;</button>
           </article>
 
-          <!-- 18. Organizaciones Multi-Tenant -->
+          <!-- 18. Gestión de organizaciones -->
           <article class="module-card" data-category="gobierno">
             <div class="module-card__meta">
               <span class="icon-tile icon-tile--teal" aria-hidden="true">
                 <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1.5" /><rect x="14" y="3" width="7" height="7" rx="1.5" /><rect x="3" y="14" width="7" height="7" rx="1.5" /><rect x="14" y="14" width="7" height="7" rx="1.5" /></svg>
               </span>
-              <span class="module-cat-tag">Gobierno · SaaS</span>
+              <span class="module-cat-tag">Gobierno</span>
             </div>
-            <h3 class="module-card__title">Organizaciones Multi-Tenant (Tenants)</h3>
-            <p class="module-card__desc">Aprovisione clientes o holdings completamente aislados desde un panel central.</p>
+            <h3 class="module-card__title">Gestión de organizaciones</h3>
+            <p class="module-card__desc">Administre empresas cliente o unidades de negocio independientes desde un panel central.</p>
             <ul class="module-card__list">
-              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>Alta de organización con slug propio y Super Administrador inicial</li>
-              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>Aislamiento real por tenant_id y Row Level Security (RLS)</li>
-              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>Activación y suspensión inmediata sin afectar a otros clientes</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>Alta rápida de organización con su administrador principal</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>Separación total de usuarios, documentos y finanzas entre clientes</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>Activación o suspensión inmediata de acceso cuando lo requiera</li>
             </ul>
-            <button type="button" class="module-card__cta" data-select-interest="Organizaciones Multi-Tenant">Ver en demo &rarr;</button>
+            <button type="button" class="module-card__cta" data-select-interest="Gestión de organizaciones">Ver en demo &rarr;</button>
           </article>
         </div>
 
@@ -968,7 +968,7 @@
                 </div>
                 <span class="pipeline-step__num">6</span>
               </div>
-              <h3 class="pipeline-step__title">Archivo SHA-256</h3>
+              <h3 class="pipeline-step__title">Archivo automático</h3>
               <p class="pipeline-step__sub">PDF guardado en el expediente único</p>
             </button>
           </div>
@@ -1069,13 +1069,13 @@
 
         <!-- Corporate Architecture 360 Hierarchy -->
         <div class="hierarchy-card reveal">
-          <div class="hierarchy-tree" aria-label="Jerarquía corporativa multi-tenant, multiempresa, sucursales y almacenes">
+          <div class="hierarchy-tree" aria-label="Jerarquía corporativa multiempresa, sucursales y almacenes">
             <div class="hierarchy-node hierarchy-node--root">
               <div class="hierarchy-node__top">
-                <span>Organización (Tenant aislado con PostgreSQL RLS)</span>
-                <span class="mono" style="font-size: 0.74rem; opacity: 0.9;">RLS activo</span>
+                <span>Organización corporativa (entorno privado y aislado)</span>
+                <span class="mono" style="font-size: 0.74rem; opacity: 0.9;">Control central</span>
               </div>
-              <small>Usuarios, roles RBAC, taxonomía documental, workflows y auditoría independiente</small>
+              <small>Usuarios, permisos, tipos de expediente, flujos de aprobación y auditoría propia</small>
             </div>
 
             <div class="hierarchy-node">
@@ -1097,7 +1097,7 @@
                 <div class="hierarchy-node__top">
                   <span>Almacenes por Empresa</span>
                 </div>
-                <small>ALM-01, ALM-02 y bodegas físicas con filtro directo de inventario y kardex.</small>
+                <small>Bodegas y almacenes por empresa con filtro directo de inventario y kardex.</small>
               </div>
             </div>
           </div>
@@ -1106,11 +1106,11 @@
             <div class="section-eyebrow">Estructura corporativa 360&deg;</div>
             <h3>Todas sus razones sociales, sedes y almacenes en una sola plataforma.</h3>
             <p>
-              Al dar de alta una nueva empresa, Flowly inicializa automáticamente su plan de cuentas, mapeo contable,
+              Al dar de alta una nueva empresa, Flowly prepara automáticamente su plan de cuentas, mapeo contable,
               plantilla de facturación fiscal y cajas base. Cada compañía mantiene separadas sus sucursales, tiendas,
               almacenes, bancos e inventario.
             </p>
-            <a href="#solicitar-demo" class="btn btn--primary btn--sm" data-select-interest="Arquitectura multiempresa, sucursales y almacenes">
+            <a href="#solicitar-demo" class="btn btn--primary btn--sm" data-select-interest="Estructura multiempresa, sucursales y almacenes">
               Evaluar para mi estructura corporativa
             </a>
           </div>
@@ -1125,15 +1125,15 @@
       <div class="container">
         <div class="section-header reveal">
           <div class="section-eyebrow">
-            <span class="section-eyebrow__tag">04 · Seguridad e infraestructura</span>
-            Confianza de nivel corporativo
+            <span class="section-eyebrow__tag">04 · Seguridad y control</span>
+            Confianza empresarial
           </div>
           <h2 class="section-title">
-            Endurecido desde la base de datos <span class="text-accent">hasta el contenedor.</span>
+            Seguridad de nivel corporativo, <span class="text-accent">desde el diseño.</span>
           </h2>
           <p class="section-subtitle">
-            Arquitectura diseñada para auditorías exigentes y entornos regulados: opere en la nube, en sus
-            servidores on-premise con Docker o incluso en intranets sin acceso a internet.
+            Su información es su activo más valioso. Flowly protege cada documento, aprobación y operación
+            financiera, y puede funcionar en la nube o en los servidores propios de su empresa.
           </p>
         </div>
 
@@ -1142,48 +1142,48 @@
             <span class="icon-tile icon-tile--teal" aria-hidden="true">
               <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3" /><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3" /><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5" /></svg>
             </span>
-            <h3>PostgreSQL RLS sin BYPASSRLS</h3>
-            <p>Aislamiento multi-tenant real a nivel de fila en base de datos, ejecutado con rol aplicativo sin privilegios de superusuario.</p>
+            <h3>Aislamiento por cliente</h3>
+            <p>Cada organización y razón social opera en un entorno estrictamente separado que garantiza la privacidad total de sus datos.</p>
           </article>
 
           <article class="security-card">
             <span class="icon-tile icon-tile--green" aria-hidden="true">
               <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 11c0 3.517-1.009 6.799-2.753 9.571m-3.44-2.04l.054-.09A13.916 13.916 0 0 0 8 11a4 4 0 1 1 8 0c0 1.017-.07 2.019-.203 3m-2.118 6.844A21.88 21.88 0 0 0 15.171 17m3.839 1.132c.645-2.266.99-4.659.99-7.132A8 8 0 0 0 8 4.07" /></svg>
             </span>
-            <h3>Cadena de hashes SHA-256</h3>
-            <p>Triggers anti-UPDATE/DELETE/TRUNCATE y verificador criptográfico que detecta cualquier intento de alteración en la bitácora.</p>
+            <h3>Auditoría inalterable</h3>
+            <p>Cada consulta, carga, aprobación o pago queda registrado con usuario, fecha y detalle, sin posibilidad de edición ni borrado.</p>
           </article>
 
           <article class="security-card">
             <span class="icon-tile icon-tile--teal" aria-hidden="true">
               <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" /><polyline points="9 12 11 14 15 10" /></svg>
             </span>
-            <h3>Custodia S3 / MinIO + ClamAV</h3>
-            <p>Escaneo antivirus automático al cargar archivos, cifrado SSE-KMS en reposo, huella SHA-256 y versionado de documentos.</p>
+            <h3>Documentos resguardados</h3>
+            <p>Verificación automática de integridad, revisión de seguridad al cargar archivos, respaldos protegidos y control de versiones.</p>
           </article>
 
           <article class="security-card">
             <span class="icon-tile icon-tile--amber" aria-hidden="true">
               <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" /><path d="M7 11V7a5 5 0 0 1 10 0v4" /></svg>
             </span>
-            <h3>Sesiones blindadas y Rate Limiting</h3>
-            <p>JWT de corta duración, refresh rotativo con revocación en Redis, límite de intentos, bloqueo y cambio de clave obligatorio.</p>
+            <h3>Accesos y sesiones protegidas</h3>
+            <p>Conexión cifrada, bloqueo preventivo ante intentos fallidos, cambio de clave en el primer ingreso y cierre inmediato al desactivar usuarios.</p>
           </article>
 
           <article class="security-card">
             <span class="icon-tile icon-tile--blue" aria-hidden="true">
               <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" /><circle cx="9" cy="7" r="4" /><path d="M23 21v-2a4 4 0 0 0-3-3.87" /><path d="M16 3.13a4 4 0 0 1 0 7.75" /></svg>
             </span>
-            <h3>RBAC granular + Perfil Sucursal</h3>
-            <p>Permisos finos por módulo y acción aplicados en caliente, más perfiles de sucursal o tienda para restringir el alcance operativo.</p>
+            <h3>Roles y permisos a medida</h3>
+            <p>Defina con precisión quién puede ver, crear, editar, aprobar o exportar información en cada módulo y en cada sucursal o tienda.</p>
           </article>
 
           <article class="security-card">
             <span class="icon-tile icon-tile--blue" aria-hidden="true">
               <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 4 23 10 17 10" /><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10" /></svg>
             </span>
-            <h3>Nube, On-Premise o Intranet Offline</h3>
-            <p>Contenedores Docker endurecidos sin root, Nginx con CSP estricta y tipografías embebidas para operar incluso sin internet.</p>
+            <h3>Despliegue flexible</h3>
+            <p>Opere en la nube gestionada, en los servidores propios de su empresa o en redes internas privadas. Usted decide dónde viven sus datos.</p>
           </article>
         </div>
 
@@ -1213,19 +1213,19 @@
                   Venta, stock y archivo PDF
                 </button>
                 <button type="button" class="prompt-chip" data-chat-topic="ocr">
-                  OCR local de cédula y RIF
+                  Lectura de cédula y RIF
                 </button>
                 <button type="button" class="prompt-chip" data-chat-topic="workflow">
-                  Workflows BPM y colas SLA
+                  Flujos de aprobación
                 </button>
                 <button type="button" class="prompt-chip" data-chat-topic="estructura">
                   Empresas, sucursales y almacenes
                 </button>
                 <button type="button" class="prompt-chip" data-chat-topic="reportes">
-                  Reportes CSV, Excel y PDF
+                  Reportes en Excel y PDF
                 </button>
                 <button type="button" class="prompt-chip" data-chat-topic="auditoria">
-                  Verificar auditoría SHA-256
+                  Consultar historial de auditoría
                 </button>
               </div>
             </div>
@@ -1258,7 +1258,7 @@
                 ¿Y la factura queda en el expediente?
               </div>
               <div class="chat-bubble chat-bubble--bot">
-                Sí. Al vincular el expediente del cliente o proveedor, el PDF se archiva automáticamente en su categoría configurada con huella SHA-256.
+                Sí. Al vincular el expediente del cliente o proveedor, el PDF se archiva automáticamente en su categoría con respaldo verificable.
               </div>
             </div>
           </div>
@@ -1274,14 +1274,14 @@
         <div class="section-header reveal">
           <div class="section-eyebrow">
             <span class="section-eyebrow__tag">05 · Industrias e implementación</span>
-            Un core, cero re-desarrollo entre verticales
+            Adaptable a cada industria sin desarrollos a medida
           </div>
           <h2 class="section-title">
             Diseñado para empresas que <span class="text-accent">no se pueden detener.</span>
           </h2>
           <p class="section-subtitle">
-            Gracias a su taxonomía dinámica, diccionarios y flujos BPM configurables, Flowly se adapta a
-            múltiples industrias sin escribir una sola línea de código.
+            Gracias a sus expedientes personalizables, listas desplegables y flujos de aprobación configurables,
+            Flowly se adapta a múltiples industrias sin programar.
           </p>
         </div>
 
@@ -1300,7 +1300,7 @@
               <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v18M5 8h14M7 8l-3 7h6l-3-7zM17 8l-3 7h6l-3-7z" /></svg>
             </span>
             <h3>Banca, Finanzas y Servicios</h3>
-            <p>Expedientes de clientes KYC, lectura OCR de cédula y RIF, workflows de aprobación con SLA y auditoría SHA-256.</p>
+            <p>Expedientes de clientes, lectura automática de cédula y RIF, flujos de aprobación con plazos y auditoría trazable.</p>
             <button type="button" class="module-card__cta" data-select-industry="Banca, Finanzas y Servicios">Demo para mi sector &rarr;</button>
           </article>
 
@@ -1309,7 +1309,7 @@
               <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z" /></svg>
             </span>
             <h3>Aduana, Logística y Energía</h3>
-            <p>Expedientes por embarque o proyecto, control estricto de vigencias, despliegue on-premise offline y trazabilidad legal.</p>
+            <p>Expedientes por embarque o proyecto, control estricto de vigencias, operación en servidores propios sin internet y trazabilidad legal.</p>
             <button type="button" class="module-card__cta" data-select-industry="Aduana, Logística y Energía">Demo para mi sector &rarr;</button>
           </article>
 
@@ -1339,8 +1339,8 @@
 
             <article class="step-card">
               <div class="step-card__num">02</div>
-              <h4>Configuración sin código</h4>
-              <p>Definimos expedientes, diccionarios, workflows BPM, plantillas fiscales, plan de cuentas y roles RBAC.</p>
+              <h4>Configuración a medida</h4>
+              <p>Definimos expedientes, listas desplegables, flujos de aprobación, plantillas fiscales, plan de cuentas y roles de usuario.</p>
             </article>
 
             <article class="step-card">
@@ -1366,9 +1366,9 @@
       <div class="container">
         <div class="section-header section-header--center reveal">
           <div class="section-eyebrow">Resolvemos sus dudas</div>
-          <h2 class="section-title">Preguntas frecuentes de equipos financieros, legales y de TI</h2>
+          <h2 class="section-title">Preguntas frecuentes antes de implementar Flowly</h2>
           <p class="section-subtitle">
-            Respuestas técnicas y comerciales claras antes de iniciar su evaluación de Flowly.
+            Todo lo que necesita saber para evaluar Flowly en su empresa.
           </p>
         </div>
 
@@ -1379,7 +1379,7 @@
               <span class="faq-trigger__icon" aria-hidden="true">+</span>
             </button>
             <div class="faq-panel">
-              Sí. Flowly opera sobre una arquitectura monolítica modular donde los 18 módulos comparten permisos RBAC,
+              Sí. Flowly opera sobre una plataforma modular donde los 18 módulos comparten usuarios, permisos,
               expedientes y auditoría. Puede activar los módulos prioritarios hoy y habilitar tesorería, almacenes o
               sucursales sin migraciones ni pérdida de datos.
             </div>
@@ -1387,12 +1387,12 @@
 
           <div class="faq-item">
             <button type="button" class="faq-trigger" aria-expanded="false">
-              <span>¿El OCR de cédula y RIF envía nuestros documentos a servidores externos?</span>
+              <span>¿La lectura automática de cédula y RIF envía nuestros documentos a terceros?</span>
               <span class="faq-trigger__icon" aria-hidden="true">+</span>
             </button>
             <div class="faq-panel">
-              No. El motor OCR (Tesseract en español) y la lectura nativa de PDFs del SENIAT se ejecutan de forma local
-              dentro de su propia instancia. Ningún documento de identidad ni fiscal sale de su servidor.
+              No. La lectura automática de cédulas y certificados RIF se procesa de forma privada dentro de su propia
+              plataforma. Ningún documento de identidad ni fiscal sale de su empresa.
             </div>
           </div>
 
@@ -1402,20 +1402,20 @@
               <span class="faq-trigger__icon" aria-hidden="true">+</span>
             </button>
             <div class="faq-panel">
-              Cada organización cliente cuenta con aislamiento estricto por PostgreSQL Row Level Security (RLS). Dentro
-              de su organización, cada razón social tiene su propio plan de cuentas, mapeo contable, plantilla fiscal,
-              bancos, presupuestos, sucursales/tiendas y almacenes independientes.
+              Cada organización cliente opera en un entorno completamente privado y aislado. Dentro de su empresa,
+              cada razón social tiene su propio plan de cuentas, mapeo contable, plantilla fiscal, bancos,
+              presupuestos, sucursales o tiendas y almacenes independientes.
             </div>
           </div>
 
           <div class="faq-item">
             <button type="button" class="faq-trigger" aria-expanded="false">
-              <span>¿Flowly puede operar en nuestros servidores on-premise o en una intranet sin internet?</span>
+              <span>¿Flowly puede operar en nuestros servidores propios o en una red interna privada?</span>
               <span class="faq-trigger__icon" aria-hidden="true">+</span>
             </button>
             <div class="faq-panel">
-              Sí. Se despliega tanto en la nube como on-premise con contenedores Docker endurecidos, almacenamiento S3 o
-              MinIO cifrado (SSE-KMS), antivirus ClamAV y tipografías embebidas sin peticiones externas.
+              Sí. Puede desplegarse en la nube gestionada o instalarse directamente en los servidores de su empresa,
+              incluso en redes internas privadas sin conexión a internet, con almacenamiento protegido y verificación de seguridad.
             </div>
           </div>
 
@@ -1426,8 +1426,8 @@
             </button>
             <div class="faq-panel">
               El constructor de reportes cruza información documental y de tesorería con filtros y agrupaciones, y exporta
-              a CSV, Excel (.xlsx) y PDF. Cada exportación, descarga o modificación queda registrada en una bitácora
-              inmutable con cadena de hashes SHA-256 verificable.
+              a CSV, Excel (.xlsx) y PDF. Cada exportación, descarga o cambio queda registrado en un historial inalterable
+              listo para auditorías internas o externas.
             </div>
           </div>
         </div>
@@ -1453,7 +1453,7 @@
               </li>
               <li>
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12" /></svg>
-                Evaluación técnica para nube, on-premise Docker o intranet offline
+                Evaluación para operar en la nube o en sus propios servidores
               </li>
               <li>
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12" /></svg>
@@ -1521,7 +1521,7 @@
                     <select id="deployment" name="deployment">
                       <option value="Por definir con asesor">Por definir con asesor</option>
                       <option value="Nube gestionada">Nube gestionada</option>
-                      <option value="On-Premise (Docker / MinIO)">On-Premise (Docker / MinIO)</option>
+                      <option value="En servidores propios">En servidores propios</option>
                     </select>
                   </div>
 
@@ -1531,7 +1531,7 @@
                       type="text"
                       id="interest"
                       name="interest"
-                      placeholder="Ej. Tesorería, OCR, Workflows..."
+                      placeholder="Ej. Tesorería, expedientes, aprobaciones..."
                     />
                   </div>
                 </div>
@@ -1593,16 +1593,16 @@
             </span>
           </a>
           <p class="footer-desc">
-            Plataforma empresarial de 18 módulos que conecta expedientes dinámicos, OCR local, BPM con SLA,
-            tesorería multiempresa, sucursales, almacenes, facturación fiscal y auditoría criptográfica SHA-256.
+            Plataforma empresarial de 18 módulos que conecta expedientes a medida, lectura de cédula y RIF, flujos de aprobación,
+            tesorería multiempresa, sucursales, almacenes, facturación fiscal y auditoría inalterable.
           </p>
         </div>
 
         <div class="footer-col">
           <h4>Plataforma</h4>
           <ul>
-            <li><a href="#modulos">Casos, taxonomía y OCR local</a></li>
-            <li><a href="#modulos">Workflows BPM y alertas</a></li>
+            <li><a href="#modulos">Expedientes y lectura de RIF</a></li>
+            <li><a href="#modulos">Flujos de aprobación y alertas</a></li>
             <li><a href="#pagos-tesoreria">Pagos y tesorería (8 pestañas)</a></li>
             <li><a href="#pagos-tesoreria">Empresas, sucursales y almacenes</a></li>
             <li><a href="#asistente-ia">Asistente con IA y guías</a></li>
@@ -1612,7 +1612,9 @@
         <div class="footer-col">
           <h4>Seguridad y Control</h4>
           <ul>
-            <li><a href="#seguridad">S3 / MinIO + Antivirus ClamAV</a></li>
+            <li><a href="#seguridad">Protección y privacidad de datos</a></li>
+            <li><a href="#seguridad">Roles, permisos y auditoría</a></li>
+            <li><a href="#seguridad">Nube o servidores propios</a></li>
             <li><a href="#industrias">Industrias y verticales</a></li>
             <li><a href="#faq">Preguntas frecuentes</a></li>
           </ul>
@@ -1669,8 +1671,8 @@
 
         <a href="#solicitar-demo" class="advisor-channel" id="modalGoOnPremise">
           <div>
-            <strong>Evaluar despliegue On-Premise (Docker / MinIO)</strong>
-            <span>Consulte requisitos de infraestructura, RLS y operación offline</span>
+            <strong>Evaluar instalación en servidores propios</strong>
+            <span>Consulte opciones de despliegue privado para su empresa</span>
           </div>
           <span aria-hidden="true">&rarr;</span>
         </a>
