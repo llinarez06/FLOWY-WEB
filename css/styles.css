@@ -84,6 +84,34 @@ body {
   background-color: var(--bg-canvas);
   line-height: 1.55;
   overflow-x: clip;
+  position: relative;
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  pointer-events: none;
+  background-image: url('flowly-process-bg.jpg');
+  background-size: cover;
+  background-position: center top;
+  background-repeat: no-repeat;
+  opacity: 0.28;
+}
+
+body::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: linear-gradient(
+    180deg,
+    rgba(244, 247, 248, 0.72) 0%,
+    rgba(244, 247, 248, 0.82) 50%,
+    rgba(244, 247, 248, 0.76) 100%
+  );
 }
 
 img,
@@ -174,7 +202,9 @@ h3 {
 }
 
 .section--alt {
-  background: var(--bg-surface);
+  background: rgba(255, 255, 255, 0.82);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
   border-top: 1px solid var(--border-subtle);
   border-bottom: 1px solid var(--border-subtle);
 }
@@ -493,10 +523,30 @@ h3 {
    ========================================================================== */
 .hero {
   position: relative;
+  overflow: hidden;
   padding: 22px 0 24px;
-  background-image: radial-gradient(rgba(11, 23, 42, 0.075) 1px, transparent 1px);
-  background-size: 22px 22px;
   border-bottom: 1px solid var(--border-subtle);
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background:
+    linear-gradient(
+      96deg,
+      rgba(244, 247, 248, 0.94) 0%,
+      rgba(244, 247, 248, 0.85) 44%,
+      rgba(244, 247, 248, 0.44) 100%
+    ),
+    url('flowly-process-bg.jpg') center right / cover no-repeat;
+}
+
+.hero > .container {
+  position: relative;
+  z-index: 1;
 }
 
 .hero__grid {
@@ -1748,7 +1798,17 @@ h3 {
 }
 
 .cta-card {
-  background: var(--bg-dark);
+  background-color: var(--bg-dark);
+  background-image:
+    linear-gradient(
+      135deg,
+      rgba(11, 23, 42, 0.93) 0%,
+      rgba(11, 23, 42, 0.86) 60%,
+      rgba(11, 118, 108, 0.8) 100%
+    ),
+    url('flowly-process-bg.jpg');
+  background-size: cover;
+  background-position: center right;
   color: var(--text-inverse);
   border-radius: var(--radius-lg);
   padding: 24px 18px;
