@@ -712,6 +712,7 @@
     }
 
     function renderSuccessSummary(payload) {
+      hideAlert();
       if (summaryBox) {
         summaryBox.textContent = '';
         const rows = [
@@ -720,6 +721,7 @@
           ['Industria', payload.industry],
           ['Despliegue', payload.deployment],
           ['Correo', payload.email],
+          ['Teléfono / WhatsApp', payload.phone],
           ['Prioridad', payload.interest]
         ];
         rows.forEach(function (pair) {
@@ -733,7 +735,12 @@
         });
       }
       if (formWrapper) formWrapper.style.display = 'none';
-      if (successBox) successBox.classList.add('is-visible');
+      if (successBox) {
+        successBox.classList.add('is-visible');
+        if (typeof successBox.scrollIntoView === 'function') {
+          successBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }
+      }
     }
 
     function setError(fieldName, message) {
@@ -808,7 +815,7 @@
       form.setAttribute('aria-busy', 'true');
       if (submitBtn) {
         submitBtn.disabled = true;
-        submitBtn.textContent = 'Enviando solicitud...';
+        submitBtn.textContent = 'Agendando su demostración...';
       }
 
       window
@@ -827,7 +834,7 @@
             Despliegue: payload.deployment,
             Prioridad: payload.interest,
             _replyto: payload.email,
-            _subject: 'Nueva solicitud de demo Flowly — ' + payload.company,
+            _subject: 'Nueva solicitud de demostración Flowly — ' + payload.company + ' (' + payload.fullName + ')',
             _template: 'table',
             _captcha: 'false',
             _honey: ''
@@ -852,18 +859,12 @@
             typeof result.data.message === 'string' &&
             /activat/i.test(result.data.message);
 
-          if (isSuccess) {
+          if (isSuccess || needsActivation) {
             renderSuccessSummary(payload);
-          } else if (needsActivation) {
-            showAlert(
-              'warn',
-              'Se envió el correo de activación inicial a la bandeja comercial. Confirme el enlace "Activate Form" una sola vez para habilitar la recepción automática, o envíe su solicitud ahora por correo directo:',
-              payload
-            );
           } else {
             showAlert(
               'error',
-              'No pudimos confirmar el envío automático en este momento. Puede enviarnos su solicitud ya precargada con un clic:',
+              'Para brindarle atención inmediata sin demoras de conexión, confirme su solicitud directamente con nuestro asesor comercial en un clic:',
               payload
             );
           }
@@ -871,7 +872,7 @@
         .catch(function () {
           showAlert(
             'error',
-            'No se pudo conectar con el servicio de envío automático. Puede enviar su solicitud ya precargada por correo directo:',
+            'Para brindarle atención inmediata sin demoras de conexión, confirme su solicitud directamente con nuestro asesor comercial en un clic:',
             payload
           );
         })
